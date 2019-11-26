@@ -7,8 +7,10 @@ Pumpkin is split into 3 primary components:
 # Network Server
 
 What a network server handles:
-- Receiving packets from client sockets
-- Sending out packets to client sockets
+- Receiving packets from client sockets and sending them off to world servers as events
+- Receiving events from world servers and sending them off to client sockets as packets
+
+The goal for network servers is to be completely version independent, by translating events from world servers to their respective type of packet of their client version.
 
 # World Server
 
