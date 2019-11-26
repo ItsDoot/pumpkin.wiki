@@ -30,5 +30,5 @@ What a chat server handles:
   - Message Type: `SocketAddress` - The client wanting to connect.
   - Connect to the given chat server.
 - `chat:<chat-server-id>:disconnect`
-  - 
+  - Message Type: `SocketAddress` - The client wanting to disconnect.
   - Disconnect from the given chat server.
