@@ -14,6 +14,8 @@ The goal for network servers is to be completely version independent, by transla
 
 # World Server
 
+All that World Servers require of a client is for them to meet the minimum version requirement set by the World Server, letting the Network Servers handle the translation. This in theory would allow a 1.14.4 client to connect to a Classic server, for example.
+
 What a world server handles:
 - Entities
 - Chunks
