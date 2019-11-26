@@ -1,4 +1,4 @@
-Pumpkin is split into 3 primary components:
+Pumpkin is split into 3 primary components (as Vert.x Verticles):
 
 - Network Server
 - World Server
@@ -20,6 +20,10 @@ What a world server handles:
 - Blocks
 - Items
 - Inventories
+
+Possible ideas for Worker Verticles:
+- Off-load World Gen
+- Off-load Path Finding / AI
 
 # Chat Server
 
